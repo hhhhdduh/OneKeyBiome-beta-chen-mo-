@@ -1,0 +1,2124 @@
+{
+  "namespace": "onekeybiome_v16_browser",
+  "browser": {
+    "type": "screen",
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "layer": 0,
+    "visible": true,
+    "controls": [
+      {
+        "mask": {
+          "type": "image",
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "layer": 0,
+          "texture": "textures/ui/Black",
+          "alpha": 0.0,
+          "visible": true,
+          "keep_ratio": false,
+          "clips_children": false,
+          "clip_offset": [
+            0,
+            0
+          ],
+          "clip_direction": "left",
+          "clip_ratio": 0.0,
+          "uv": [
+            0,
+            0
+          ],
+          "uv_size": [
+            0,
+            0
+          ],
+          "propagate_alpha": false
+        }
+      },
+      {
+        "panel": {
+          "type": "panel",
+          "size": [
+            320,
+            212
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "layer": 1,
+          "clips_children": false,
+          "visible": true,
+          "controls": [
+            {
+              "panel_bg": {
+                "type": "image",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "offset": [
+                  0,
+                  0
+                ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": 0,
+                "texture": "textures/ui/dialog_background_opaque",
+                "alpha": 0.82,
+                "visible": true,
+                "keep_ratio": false,
+                "clips_children": false,
+                "clip_offset": [
+                  0,
+                  0
+                ],
+                "clip_direction": "left",
+                "clip_ratio": 0.0,
+                "uv": [
+                  0,
+                  0
+                ],
+                "uv_size": [
+                  0,
+                  0
+                ],
+                "propagate_alpha": false
+              }
+            },
+            {
+              "feather_t1": {
+                "type": "image",
+                "size": [
+                  "100%",
+                  8
+                ],
+                "offset": [
+                  0,
+                  0
+                ],
+                "anchor_from": "top_middle",
+                "anchor_to": "top_middle",
+                "layer": 1,
+                "texture": "textures/ui/Black",
+                "alpha": 0.14,
+                "visible": true,
+                "keep_ratio": false,
+                "clips_children": false,
+                "clip_offset": [
+                  0,
+                  0
+                ],
+                "clip_direction": "left",
+                "clip_ratio": 0.0,
+                "uv": [
+                  0,
+                  0
+                ],
+                "uv_size": [
+                  0,
+                  0
+                ],
+                "propagate_alpha": false
+              }
+            },
+            {
+              "feather_t2": {
+                "type": "image",
+                "size": [
+                  "100%",
+                  8
+                ],
+                "offset": [
+                  0,
+                  6
+                ],
+                "anchor_from": "top_middle",
+                "anchor_to": "top_middle",
+                "layer": 1,
+                "texture": "textures/ui/Black",
+                "alpha": 0.05,
+                "visible": true,
+                "keep_ratio": false,
+                "clips_children": false,
+                "clip_offset": [
+                  0,
+                  0
+                ],
+                "clip_direction": "left",
+                "clip_ratio": 0.0,
+                "uv": [
+                  0,
+                  0
+                ],
+                "uv_size": [
+                  0,
+                  0
+                ],
+                "propagate_alpha": false
+              }
+            },
+            {
+              "feather_b1": {
+                "type": "image",
+                "size": [
+                  "100%",
+                  8
+                ],
+                "offset": [
+                  0,
+                  0
+                ],
+                "anchor_from": "bottom_middle",
+                "anchor_to": "bottom_middle",
+                "layer": 1,
+                "texture": "textures/ui/Black",
+                "alpha": 0.14,
+                "visible": true,
+                "keep_ratio": false,
+                "clips_children": false,
+                "clip_offset": [
+                  0,
+                  0
+                ],
+                "clip_direction": "left",
+                "clip_ratio": 0.0,
+                "uv": [
+                  0,
+                  0
+                ],
+                "uv_size": [
+                  0,
+                  0
+                ],
+                "propagate_alpha": false
+              }
+            },
+            {
+              "feather_b2": {
+                "type": "image",
+                "size": [
+                  "100%",
+                  8
+                ],
+                "offset": [
+                  0,
+                  -6
+                ],
+                "anchor_from": "bottom_middle",
+                "anchor_to": "bottom_middle",
+                "layer": 1,
+                "texture": "textures/ui/Black",
+                "alpha": 0.05,
+                "visible": true,
+                "keep_ratio": false,
+                "clips_children": false,
+                "clip_offset": [
+                  0,
+                  0
+                ],
+                "clip_direction": "left",
+                "clip_ratio": 0.0,
+                "uv": [
+                  0,
+                  0
+                ],
+                "uv_size": [
+                  0,
+                  0
+                ],
+                "propagate_alpha": false
+              }
+            },
+            {
+              "feather_l1": {
+                "type": "image",
+                "size": [
+                  8,
+                  "100%"
+                ],
+                "offset": [
+                  0,
+                  0
+                ],
+                "anchor_from": "left_middle",
+                "anchor_to": "left_middle",
+                "layer": 1,
+                "texture": "textures/ui/Black",
+                "alpha": 0.14,
+                "visible": true,
+                "keep_ratio": false,
+                "clips_children": false,
+                "clip_offset": [
+                  0,
+                  0
+                ],
+                "clip_direction": "left",
+                "clip_ratio": 0.0,
+                "uv": [
+                  0,
+                  0
+                ],
+                "uv_size": [
+                  0,
+                  0
+                ],
+                "propagate_alpha": false
+              }
+            },
+            {
+              "feather_l2": {
+                "type": "image",
+                "size": [
+                  8,
+                  "100%"
+                ],
+                "offset": [
+                  6,
+                  0
+                ],
+                "anchor_from": "left_middle",
+                "anchor_to": "left_middle",
+                "layer": 1,
+                "texture": "textures/ui/Black",
+                "alpha": 0.05,
+                "visible": true,
+                "keep_ratio": false,
+                "clips_children": false,
+                "clip_offset": [
+                  0,
+                  0
+                ],
+                "clip_direction": "left",
+                "clip_ratio": 0.0,
+                "uv": [
+                  0,
+                  0
+                ],
+                "uv_size": [
+                  0,
+                  0
+                ],
+                "propagate_alpha": false
+              }
+            },
+            {
+              "feather_r1": {
+                "type": "image",
+                "size": [
+                  8,
+                  "100%"
+                ],
+                "offset": [
+                  0,
+                  0
+                ],
+                "anchor_from": "right_middle",
+                "anchor_to": "right_middle",
+                "layer": 1,
+                "texture": "textures/ui/Black",
+                "alpha": 0.14,
+                "visible": true,
+                "keep_ratio": false,
+                "clips_children": false,
+                "clip_offset": [
+                  0,
+                  0
+                ],
+                "clip_direction": "left",
+                "clip_ratio": 0.0,
+                "uv": [
+                  0,
+                  0
+                ],
+                "uv_size": [
+                  0,
+                  0
+                ],
+                "propagate_alpha": false
+              }
+            },
+            {
+              "feather_r2": {
+                "type": "image",
+                "size": [
+                  8,
+                  "100%"
+                ],
+                "offset": [
+                  -6,
+                  0
+                ],
+                "anchor_from": "right_middle",
+                "anchor_to": "right_middle",
+                "layer": 1,
+                "texture": "textures/ui/Black",
+                "alpha": 0.05,
+                "visible": true,
+                "keep_ratio": false,
+                "clips_children": false,
+                "clip_offset": [
+                  0,
+                  0
+                ],
+                "clip_direction": "left",
+                "clip_ratio": 0.0,
+                "uv": [
+                  0,
+                  0
+                ],
+                "uv_size": [
+                  0,
+                  0
+                ],
+                "propagate_alpha": false
+              }
+            },
+            {
+              "title_label": {
+                "type": "label",
+                "size": [
+                  150,
+                  14
+                ],
+                "offset": [
+                  -78,
+                  -96
+                ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": 7,
+                "text": "群系选择器 · 点看详情 / 长按菜单",
+                "color": [
+                  0.95,
+                  0.9,
+                  0.75
+                ],
+                "text_alignment": "center",
+                "font_size": "normal",
+                "font_type": "smooth",
+                "font_scale_factor": 1.0,
+                "shadow": false,
+                "visible": true
+              }
+            },
+            {
+              "browser_close": {
+                "type": "button",
+                "size": [
+                  26,
+                  14
+                ],
+                "offset": [
+                  146,
+                  -96
+                ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": 7,
+                "is_handle_button_move_event": true,
+                "button_mappings": [],
+                "draggable": "not_draggable",
+                "enabled": true,
+                "visible": true,
+                "clips_children": false,
+                "clip_offset": [
+                  0,
+                  0
+                ],
+                "propagate_alpha": false,
+                "controls": [
+                  {
+                    "default": {
+                      "type": "image",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "offset": [
+                        0,
+                        0
+                      ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "layer": 1,
+                      "texture": "textures/netease/common/button/default",
+                      "alpha": 1.0,
+                      "visible": true,
+                      "keep_ratio": false,
+                      "clip_direction": "left",
+                      "clip_offset": [
+                        0,
+                        0
+                      ],
+                      "clip_ratio": 0.0,
+                      "clips_children": false,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "uv_size": [
+                        0,
+                        0
+                      ]
+                    }
+                  },
+                  {
+                    "hover": {
+                      "type": "image",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "offset": [
+                        0,
+                        0
+                      ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "layer": 1,
+                      "texture": "textures/netease/common/button/hover",
+                      "alpha": 1.0,
+                      "visible": false,
+                      "keep_ratio": false,
+                      "clip_direction": "left",
+                      "clip_offset": [
+                        0,
+                        0
+                      ],
+                      "clip_ratio": 0.0,
+                      "clips_children": false,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "uv_size": [
+                        0,
+                        0
+                      ]
+                    }
+                  },
+                  {
+                    "pressed": {
+                      "type": "image",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "offset": [
+                        0,
+                        0
+                      ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "layer": 1,
+                      "texture": "textures/netease/common/button/pressed",
+                      "alpha": 1.0,
+                      "visible": false,
+                      "keep_ratio": false,
+                      "clip_direction": "left",
+                      "clip_offset": [
+                        0,
+                        0
+                      ],
+                      "clip_ratio": 0.0,
+                      "clips_children": false,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "uv_size": [
+                        0,
+                        0
+                      ]
+                    }
+                  },
+                  {
+                    "btn_label": {
+                      "type": "label",
+                      "size": [
+                        24,
+                        12
+                      ],
+                      "offset": [
+                        0,
+                        0
+                      ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "layer": 8,
+                      "text": "关闭",
+                      "color": [
+                        1,
+                        1,
+                        1
+                      ],
+                      "text_alignment": "center",
+                      "font_size": "normal",
+                      "font_type": "smooth",
+                      "font_scale_factor": 1.0,
+                      "shadow": false,
+                      "visible": true
+                    }
+                  }
+                ],
+                "default_control": "default",
+                "hover_control": "hover",
+                "pressed_control": "pressed",
+                "locked_control": ""
+              }
+            },
+            {
+              "dim_dropdown": {
+                "type": "button",
+                "size": [
+                  84,
+                  14
+                ],
+                "offset": [
+                  -112,
+                  -80
+                ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": 7,
+                "is_handle_button_move_event": true,
+                "button_mappings": [],
+                "draggable": "not_draggable",
+                "enabled": true,
+                "visible": true,
+                "clips_children": false,
+                "clip_offset": [
+                  0,
+                  0
+                ],
+                "propagate_alpha": false,
+                "controls": [
+                  {
+                    "default": {
+                      "type": "image",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "offset": [
+                        0,
+                        0
+                      ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "layer": 1,
+                      "texture": "textures/netease/common/button/default",
+                      "alpha": 1.0,
+                      "visible": true,
+                      "keep_ratio": false,
+                      "clip_direction": "left",
+                      "clip_offset": [
+                        0,
+                        0
+                      ],
+                      "clip_ratio": 0.0,
+                      "clips_children": false,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "uv_size": [
+                        0,
+                        0
+                      ]
+                    }
+                  },
+                  {
+                    "hover": {
+                      "type": "image",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "offset": [
+                        0,
+                        0
+                      ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "layer": 1,
+                      "texture": "textures/netease/common/button/hover",
+                      "alpha": 1.0,
+                      "visible": false,
+                      "keep_ratio": false,
+                      "clip_direction": "left",
+                      "clip_offset": [
+                        0,
+                        0
+                      ],
+                      "clip_ratio": 0.0,
+                      "clips_children": false,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "uv_size": [
+                        0,
+                        0
+                      ]
+                    }
+                  },
+                  {
+                    "pressed": {
+                      "type": "image",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "offset": [
+                        0,
+                        0
+                      ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "layer": 1,
+                      "texture": "textures/netease/common/button/pressed",
+                      "alpha": 1.0,
+                      "visible": false,
+                      "keep_ratio": false,
+                      "clip_direction": "left",
+                      "clip_offset": [
+                        0,
+                        0
+                      ],
+                      "clip_ratio": 0.0,
+                      "clips_children": false,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "uv_size": [
+                        0,
+                        0
+                      ]
+                    }
+                  },
+                  {
+                    "btn_label": {
+                      "type": "label",
+                      "size": [
+                        82,
+                        12
+                      ],
+                      "offset": [
+                        0,
+                        0
+                      ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "layer": 8,
+                      "text": "主世界  ▼",
+                      "color": [
+                        0.85,
+                        0.92,
+                        1.0
+                      ],
+                      "text_alignment": "center",
+                      "font_size": "normal",
+                      "font_type": "smooth",
+                      "font_scale_factor": 1.0,
+                      "shadow": false,
+                      "visible": true
+                    }
+                  }
+                ],
+                "default_control": "default",
+                "hover_control": "hover",
+                "pressed_control": "pressed",
+                "locked_control": ""
+              }
+            },
+            {
+              "dim_goto": {
+                "type": "button",
+                "size": [
+                  84,
+                  14
+                ],
+                "offset": [
+                  -20,
+                  -80
+                ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": 7,
+                "is_handle_button_move_event": true,
+                "button_mappings": [],
+                "draggable": "not_draggable",
+                "enabled": true,
+                "visible": true,
+                "clips_children": false,
+                "clip_offset": [
+                  0,
+                  0
+                ],
+                "propagate_alpha": false,
+                "controls": [
+                  {
+                    "default": {
+                      "type": "image",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "offset": [
+                        0,
+                        0
+                      ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "layer": 1,
+                      "texture": "textures/netease/common/button/default",
+                      "alpha": 1.0,
+                      "visible": true,
+                      "keep_ratio": false,
+                      "clip_direction": "left",
+                      "clip_offset": [
+                        0,
+                        0
+                      ],
+                      "clip_ratio": 0.0,
+                      "clips_children": false,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "uv_size": [
+                        0,
+                        0
+                      ]
+                    }
+                  },
+                  {
+                    "hover": {
+                      "type": "image",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "offset": [
+                        0,
+                        0
+                      ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "layer": 1,
+                      "texture": "textures/netease/common/button/hover",
+                      "alpha": 1.0,
+                      "visible": false,
+                      "keep_ratio": false,
+                      "clip_direction": "left",
+                      "clip_offset": [
+                        0,
+                        0
+                      ],
+                      "clip_ratio": 0.0,
+                      "clips_children": false,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "uv_size": [
+                        0,
+                        0
+                      ]
+                    }
+                  },
+                  {
+                    "pressed": {
+                      "type": "image",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "offset": [
+                        0,
+                        0
+                      ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "layer": 1,
+                      "texture": "textures/netease/common/button/pressed",
+                      "alpha": 1.0,
+                      "visible": false,
+                      "keep_ratio": false,
+                      "clip_direction": "left",
+                      "clip_offset": [
+                        0,
+                        0
+                      ],
+                      "clip_ratio": 0.0,
+                      "clips_children": false,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "uv_size": [
+                        0,
+                        0
+                      ]
+                    }
+                  },
+                  {
+                    "btn_label": {
+                      "type": "label",
+                      "size": [
+                        82,
+                        12
+                      ],
+                      "offset": [
+                        0,
+                        0
+                      ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "layer": 8,
+                      "text": "前往该维度",
+                      "color": [
+                        0.95,
+                        0.85,
+                        0.6
+                      ],
+                      "text_alignment": "center",
+                      "font_size": "normal",
+                      "font_type": "smooth",
+                      "font_scale_factor": 1.0,
+                      "shadow": false,
+                      "visible": true
+                    }
+                  }
+                ],
+                "default_control": "default",
+                "hover_control": "hover",
+                "pressed_control": "pressed",
+                "locked_control": ""
+              }
+            },
+            {
+              "dim_hint": {
+                "type": "label",
+                "size": [
+                  116,
+                  11
+                ],
+                "offset": [
+                  96,
+                  -80
+                ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": 7,
+                "text": "优先展示 主世界 ｜ 玩家当前在 主世界",
+                "color": [
+                  0.7,
+                  0.9,
+                  0.95
+                ],
+                "text_alignment": "center",
+                "font_size": "normal",
+                "font_type": "smooth",
+                "font_scale_factor": 1.0,
+                "shadow": false,
+                "visible": true
+              }
+            },
+            {
+              "dim_menu": {
+                "type": "panel",
+                "size": [
+                  122,
+                  70
+                ],
+                "offset": [
+                  -96,
+                  -34
+                ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": 9,
+                "visible": false,
+                "clips_children": false,
+                "controls": [
+                  {
+                    "dim_menu_bg": {
+                      "type": "image",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "offset": [
+                        0,
+                        0
+                      ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "layer": 9,
+                      "texture": "textures/ui/dialog_background_opaque",
+                      "alpha": 0.98,
+                      "visible": true,
+                      "keep_ratio": false
+                    }
+                  },
+                  {
+                    "dim_opt_0": {
+                      "type": "button",
+                      "size": [
+                        87,
+                        17
+                      ],
+                      "offset": [
+                        0,
+                        -27
+                      ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "layer": 11,
+                      "is_handle_button_move_event": true,
+                      "button_mappings": [],
+                      "draggable": "not_draggable",
+                      "enabled": true,
+                      "visible": true,
+                      "clips_children": false,
+                      "clip_offset": [
+                        0,
+                        0
+                      ],
+                      "propagate_alpha": false,
+                      "controls": [
+                        {
+                          "default": {
+                            "type": "image",
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 1,
+                            "texture": "textures/netease/common/button/default",
+                            "alpha": 1.0,
+                            "visible": true,
+                            "keep_ratio": false,
+                            "clip_direction": "left",
+                            "clip_offset": [
+                              0,
+                              0
+                            ],
+                            "clip_ratio": 0.0,
+                            "clips_children": false,
+                            "uv": [
+                              0,
+                              0
+                            ],
+                            "uv_size": [
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        {
+                          "hover": {
+                            "type": "image",
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 1,
+                            "texture": "textures/netease/common/button/hover",
+                            "alpha": 1.0,
+                            "visible": false,
+                            "keep_ratio": false,
+                            "clip_direction": "left",
+                            "clip_offset": [
+                              0,
+                              0
+                            ],
+                            "clip_ratio": 0.0,
+                            "clips_children": false,
+                            "uv": [
+                              0,
+                              0
+                            ],
+                            "uv_size": [
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        {
+                          "pressed": {
+                            "type": "image",
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 1,
+                            "texture": "textures/netease/common/button/pressed",
+                            "alpha": 1.0,
+                            "visible": false,
+                            "keep_ratio": false,
+                            "clip_direction": "left",
+                            "clip_offset": [
+                              0,
+                              0
+                            ],
+                            "clip_ratio": 0.0,
+                            "clips_children": false,
+                            "uv": [
+                              0,
+                              0
+                            ],
+                            "uv_size": [
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        {
+                          "btn_label": {
+                            "type": "label",
+                            "size": [
+                              87,
+                              17
+                            ],
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 12,
+                            "text": "主世界",
+                            "color": [
+                              1,
+                              1,
+                              1
+                            ],
+                            "text_alignment": "center",
+                            "font_size": "normal",
+                            "font_type": "smooth",
+                            "font_scale_factor": 1.0,
+                            "shadow": false,
+                            "visible": true
+                          }
+                        }
+                      ],
+                      "default_control": "default",
+                      "hover_control": "hover",
+                      "pressed_control": "pressed",
+                      "locked_control": ""
+                    }
+                  },
+                  {
+                    "dim_opt_1": {
+                      "type": "button",
+                      "size": [
+                        87,
+                        17
+                      ],
+                      "offset": [
+                        0,
+                        0
+                      ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "layer": 11,
+                      "is_handle_button_move_event": true,
+                      "button_mappings": [],
+                      "draggable": "not_draggable",
+                      "enabled": true,
+                      "visible": true,
+                      "clips_children": false,
+                      "clip_offset": [
+                        0,
+                        0
+                      ],
+                      "propagate_alpha": false,
+                      "controls": [
+                        {
+                          "default": {
+                            "type": "image",
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 1,
+                            "texture": "textures/netease/common/button/default",
+                            "alpha": 1.0,
+                            "visible": true,
+                            "keep_ratio": false,
+                            "clip_direction": "left",
+                            "clip_offset": [
+                              0,
+                              0
+                            ],
+                            "clip_ratio": 0.0,
+                            "clips_children": false,
+                            "uv": [
+                              0,
+                              0
+                            ],
+                            "uv_size": [
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        {
+                          "hover": {
+                            "type": "image",
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 1,
+                            "texture": "textures/netease/common/button/hover",
+                            "alpha": 1.0,
+                            "visible": false,
+                            "keep_ratio": false,
+                            "clip_direction": "left",
+                            "clip_offset": [
+                              0,
+                              0
+                            ],
+                            "clip_ratio": 0.0,
+                            "clips_children": false,
+                            "uv": [
+                              0,
+                              0
+                            ],
+                            "uv_size": [
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        {
+                          "pressed": {
+                            "type": "image",
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 1,
+                            "texture": "textures/netease/common/button/pressed",
+                            "alpha": 1.0,
+                            "visible": false,
+                            "keep_ratio": false,
+                            "clip_direction": "left",
+                            "clip_offset": [
+                              0,
+                              0
+                            ],
+                            "clip_ratio": 0.0,
+                            "clips_children": false,
+                            "uv": [
+                              0,
+                              0
+                            ],
+                            "uv_size": [
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        {
+                          "btn_label": {
+                            "type": "label",
+                            "size": [
+                              87,
+                              17
+                            ],
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 12,
+                            "text": "下界",
+                            "color": [
+                              1,
+                              1,
+                              1
+                            ],
+                            "text_alignment": "center",
+                            "font_size": "normal",
+                            "font_type": "smooth",
+                            "font_scale_factor": 1.0,
+                            "shadow": false,
+                            "visible": true
+                          }
+                        }
+                      ],
+                      "default_control": "default",
+                      "hover_control": "hover",
+                      "pressed_control": "pressed",
+                      "locked_control": ""
+                    }
+                  },
+                  {
+                    "dim_opt_2": {
+                      "type": "button",
+                      "size": [
+                        87,
+                        17
+                      ],
+                      "offset": [
+                        0,
+                        27
+                      ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "layer": 11,
+                      "is_handle_button_move_event": true,
+                      "button_mappings": [],
+                      "draggable": "not_draggable",
+                      "enabled": true,
+                      "visible": true,
+                      "clips_children": false,
+                      "clip_offset": [
+                        0,
+                        0
+                      ],
+                      "propagate_alpha": false,
+                      "controls": [
+                        {
+                          "default": {
+                            "type": "image",
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 1,
+                            "texture": "textures/netease/common/button/default",
+                            "alpha": 1.0,
+                            "visible": true,
+                            "keep_ratio": false,
+                            "clip_direction": "left",
+                            "clip_offset": [
+                              0,
+                              0
+                            ],
+                            "clip_ratio": 0.0,
+                            "clips_children": false,
+                            "uv": [
+                              0,
+                              0
+                            ],
+                            "uv_size": [
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        {
+                          "hover": {
+                            "type": "image",
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 1,
+                            "texture": "textures/netease/common/button/hover",
+                            "alpha": 1.0,
+                            "visible": false,
+                            "keep_ratio": false,
+                            "clip_direction": "left",
+                            "clip_offset": [
+                              0,
+                              0
+                            ],
+                            "clip_ratio": 0.0,
+                            "clips_children": false,
+                            "uv": [
+                              0,
+                              0
+                            ],
+                            "uv_size": [
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        {
+                          "pressed": {
+                            "type": "image",
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 1,
+                            "texture": "textures/netease/common/button/pressed",
+                            "alpha": 1.0,
+                            "visible": false,
+                            "keep_ratio": false,
+                            "clip_direction": "left",
+                            "clip_offset": [
+                              0,
+                              0
+                            ],
+                            "clip_ratio": 0.0,
+                            "clips_children": false,
+                            "uv": [
+                              0,
+                              0
+                            ],
+                            "uv_size": [
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        {
+                          "btn_label": {
+                            "type": "label",
+                            "size": [
+                              87,
+                              17
+                            ],
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 12,
+                            "text": "末地",
+                            "color": [
+                              1,
+                              1,
+                              1
+                            ],
+                            "text_alignment": "center",
+                            "font_size": "normal",
+                            "font_type": "smooth",
+                            "font_scale_factor": 1.0,
+                            "shadow": false,
+                            "visible": true
+                          }
+                        }
+                      ],
+                      "default_control": "default",
+                      "hover_control": "hover",
+                      "pressed_control": "pressed",
+                      "locked_control": ""
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "search_label": {
+                "type": "label",
+                "size": [
+                  28,
+                  12
+                ],
+                "offset": [
+                  -144,
+                  -64
+                ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": 6,
+                "text": "搜索（中文名或 ID）",
+                "color": [
+                  0.8,
+                  0.85,
+                  0.9
+                ],
+                "text_alignment": "center",
+                "font_size": "normal",
+                "font_type": "smooth",
+                "font_scale_factor": 1.0,
+                "shadow": false,
+                "visible": true
+              }
+            },
+            {
+              "search_edit": {
+                "type": "edit_box",
+                "size": [
+                  118,
+                  14
+                ],
+                "offset": [
+                  -62,
+                  -64
+                ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": 6,
+                "text": "",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "font_size": "normal",
+                "max_length": 16,
+                "enabled": true,
+                "visible": true,
+                "shadow": false,
+                "text_alignment": "center"
+              }
+            },
+            {
+              "scroll@common.scrolling_panel": {
+                "$scrolling_content": "onekeybiome_v16_browser.biome_list_content",
+                "$touch": true,
+                "$show_background": true,
+                "$scroll_background_texture": "textures/ui/ScrollRail",
+                "$scroll_box_texture": "textures/ui/newTouchScrollBox",
+                "$scroll_track_texture": "textures/ui/ScrollRail",
+                "size": [
+                  300,
+                  104
+                ],
+                "offset": [
+                  0,
+                  -6
+                ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": 5,
+                "visible": true,
+                "clips_children": true
+              }
+            },
+            {
+              "detail_title": {
+                "type": "label",
+                "size": [
+                  300,
+                  12
+                ],
+                "offset": [
+                  0,
+                  52
+                ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": 7,
+                "text": "点一行看详情 ｜ 长按弹菜单",
+                "color": [
+                  0.7,
+                  0.9,
+                  0.95
+                ],
+                "text_alignment": "center",
+                "font_size": "normal",
+                "font_type": "smooth",
+                "font_scale_factor": 1.0,
+                "shadow": false,
+                "visible": true
+              }
+            },
+            {
+              "detail_ns": {
+                "type": "label",
+                "size": [
+                  300,
+                  11
+                ],
+                "offset": [
+                  0,
+                  64
+                ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": 6,
+                "text": "命名空间：—",
+                "color": [
+                  0.9,
+                  0.9,
+                  0.75
+                ],
+                "text_alignment": "center",
+                "font_size": "normal",
+                "font_type": "smooth",
+                "font_scale_factor": 1.0,
+                "shadow": false,
+                "visible": true
+              }
+            },
+            {
+              "detail_locate": {
+                "type": "label",
+                "size": [
+                  300,
+                  11
+                ],
+                "offset": [
+                  0,
+                  76
+                ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": 6,
+                "text": "最近坐标：—",
+                "color": [
+                  0.9,
+                  0.9,
+                  0.75
+                ],
+                "text_alignment": "center",
+                "font_size": "normal",
+                "font_type": "smooth",
+                "font_scale_factor": 1.0,
+                "shadow": false,
+                "visible": true
+              }
+            },
+            {
+              "detail_tp": {
+                "type": "button",
+                "size": [
+                  110,
+                  12
+                ],
+                "offset": [
+                  -95,
+                  88
+                ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": 6,
+                "is_handle_button_move_event": true,
+                "button_mappings": [],
+                "draggable": "not_draggable",
+                "enabled": true,
+                "visible": true,
+                "clips_children": false,
+                "clip_offset": [
+                  0,
+                  0
+                ],
+                "propagate_alpha": false,
+                "controls": [
+                  {
+                    "default": {
+                      "type": "image",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "offset": [
+                        0,
+                        0
+                      ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "layer": 1,
+                      "texture": "textures/netease/common/button/default",
+                      "alpha": 1.0,
+                      "visible": true,
+                      "keep_ratio": false,
+                      "clip_direction": "left",
+                      "clip_offset": [
+                        0,
+                        0
+                      ],
+                      "clip_ratio": 0.0,
+                      "clips_children": false,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "uv_size": [
+                        0,
+                        0
+                      ]
+                    }
+                  },
+                  {
+                    "hover": {
+                      "type": "image",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "offset": [
+                        0,
+                        0
+                      ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "layer": 1,
+                      "texture": "textures/netease/common/button/hover",
+                      "alpha": 1.0,
+                      "visible": false,
+                      "keep_ratio": false,
+                      "clip_direction": "left",
+                      "clip_offset": [
+                        0,
+                        0
+                      ],
+                      "clip_ratio": 0.0,
+                      "clips_children": false,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "uv_size": [
+                        0,
+                        0
+                      ]
+                    }
+                  },
+                  {
+                    "pressed": {
+                      "type": "image",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "offset": [
+                        0,
+                        0
+                      ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "layer": 1,
+                      "texture": "textures/netease/common/button/pressed",
+                      "alpha": 1.0,
+                      "visible": false,
+                      "keep_ratio": false,
+                      "clip_direction": "left",
+                      "clip_offset": [
+                        0,
+                        0
+                      ],
+                      "clip_ratio": 0.0,
+                      "clips_children": false,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "uv_size": [
+                        0,
+                        0
+                      ]
+                    }
+                  },
+                  {
+                    "btn_label": {
+                      "type": "label",
+                      "size": [
+                        108,
+                        10
+                      ],
+                      "offset": [
+                        0,
+                        0
+                      ],
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "layer": 7,
+                      "text": "（不可跳转）",
+                      "color": [
+                        1,
+                        1,
+                        1
+                      ],
+                      "text_alignment": "center",
+                      "font_size": "normal",
+                      "font_type": "smooth",
+                      "font_scale_factor": 1.0,
+                      "shadow": false,
+                      "visible": true
+                    }
+                  }
+                ],
+                "default_control": "default",
+                "hover_control": "hover",
+                "pressed_control": "pressed",
+                "locked_control": ""
+              }
+            },
+            {
+              "detail_rule": {
+                "type": "label",
+                "size": [
+                  300,
+                  11
+                ],
+                "offset": [
+                  0,
+                  100
+                ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": 6,
+                "text": "规则：—",
+                "color": [
+                  0.9,
+                  0.85,
+                  0.6
+                ],
+                "text_alignment": "center",
+                "font_size": "normal",
+                "font_type": "smooth",
+                "font_scale_factor": 1.0,
+                "shadow": false,
+                "visible": true
+              }
+            },
+            {
+              "browser_stack": {
+                "type": "label",
+                "size": [
+                  300,
+                  10
+                ],
+                "offset": [
+                  0,
+                  100
+                ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": 6,
+                "text": "可撤回 0 次 ｜ 可恢复 0 次",
+                "color": [
+                  0.6,
+                  0.9,
+                  0.95
+                ],
+                "text_alignment": "center",
+                "font_size": "normal",
+                "font_type": "smooth",
+                "font_scale_factor": 1.0,
+                "shadow": false,
+                "visible": false
+              }
+            },
+            {
+              "browser_status": {
+                "type": "label",
+                "size": [
+                  300,
+                  10
+                ],
+                "offset": [
+                  0,
+                  100
+                ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": 6,
+                "text": "滑动浏览 87 个原版群系",
+                "color": [
+                  0.9,
+                  0.9,
+                  0.6
+                ],
+                "text_alignment": "center",
+                "font_size": "normal",
+                "font_type": "smooth",
+                "font_scale_factor": 1.0,
+                "shadow": false,
+                "visible": false
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "render_game_behind": true,
+    "is_showing_menu": true,
+    "absorbs_input": true
+  },
+  "biome_list_content": {
+    "type": "panel",
+    "size": [
+      228,
+      3000
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "layer": 1,
+    "visible": true,
+    "clips_children": false,
+    "controls": [
+      {
+        "row_template": {
+          "type": "button",
+          "size": [
+            131,
+            14
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "layer": 6,
+          "is_handle_button_move_event": true,
+          "button_mappings": [],
+          "draggable": "not_draggable",
+          "enabled": true,
+          "visible": true,
+          "clips_children": false,
+          "clip_offset": [
+            0,
+            0
+          ],
+          "propagate_alpha": false,
+          "controls": [
+            {
+              "default": {
+                "type": "image",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "offset": [
+                  0,
+                  0
+                ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": 1,
+                "texture": "textures/netease/common/button/default",
+                "alpha": 1.0,
+                "visible": true,
+                "keep_ratio": false,
+                "clip_direction": "left",
+                "clip_offset": [
+                  0,
+                  0
+                ],
+                "clip_ratio": 0.0,
+                "clips_children": false,
+                "uv": [
+                  0,
+                  0
+                ],
+                "uv_size": [
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "hover": {
+                "type": "image",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "offset": [
+                  0,
+                  0
+                ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": 1,
+                "texture": "textures/netease/common/button/hover",
+                "alpha": 1.0,
+                "visible": false,
+                "keep_ratio": false,
+                "clip_direction": "left",
+                "clip_offset": [
+                  0,
+                  0
+                ],
+                "clip_ratio": 0.0,
+                "clips_children": false,
+                "uv": [
+                  0,
+                  0
+                ],
+                "uv_size": [
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "pressed": {
+                "type": "image",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "offset": [
+                  0,
+                  0
+                ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": 1,
+                "texture": "textures/netease/common/button/pressed",
+                "alpha": 1.0,
+                "visible": false,
+                "keep_ratio": false,
+                "clip_direction": "left",
+                "clip_offset": [
+                  0,
+                  0
+                ],
+                "clip_ratio": 0.0,
+                "clips_children": false,
+                "uv": [
+                  0,
+                  0
+                ],
+                "uv_size": [
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "btn_label": {
+                "type": "label",
+                "size": [
+                  131,
+                  14
+                ],
+                "offset": [
+                  0,
+                  0
+                ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": 7,
+                "text": "（模板）",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "text_alignment": "center",
+                "font_size": "normal",
+                "font_type": "smooth",
+                "font_scale_factor": 1.0,
+                "shadow": false,
+                "visible": true
+              }
+            }
+          ],
+          "default_control": "default",
+          "hover_control": "hover",
+          "pressed_control": "pressed",
+          "locked_control": ""
+        }
+      }
+    ]
+  },
+  "anim_mask_in": {
+    "anim_type": "alpha",
+    "duration": 0.3,
+    "from": 0.0,
+    "to": 0.5,
+    "easing": "out_cubic"
+  },
+  "anim_panel_in": {
+    "anim_type": "offset",
+    "duration": 0.45,
+    "from": [
+      0,
+      40
+    ],
+    "to": [
+      0,
+      0
+    ],
+    "easing": "out_cubic"
+  },
+  "anim_panel_size": {
+    "anim_type": "size",
+    "duration": 0.32,
+    "from": [
+      275,
+      182
+    ],
+    "to": [
+      320,
+      212
+    ],
+    "easing": "out_cubic"
+  },
+  "anim_title_in": {
+    "anim_type": "alpha",
+    "duration": 0.28,
+    "from": 0.0,
+    "to": 1.0,
+    "easing": "out_cubic"
+  }
+}

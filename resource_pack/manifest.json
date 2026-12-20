@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "OneKeyBiome V16 资源包",
+    "description": "JSON UI、规则 JSON 与文案",
+    "uuid": "73737373-7373-4737-8737-737373737373",
+    "version": [0, 6, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "74747474-7474-4744-8744-747474747474",
+      "version": [0, 6, 0]
+    }
+  ]
+}

@@ -1,0 +1,702 @@
+{
+  "version": 1,
+  "note": "原版群系目录（含维度归属）：0=主世界 1=下界 2=末地；来自仓库 BiomeType 枚举",
+  "biomes": [
+    {
+      "id": "minecraft:ocean",
+      "name": "ocean",
+      "cn": "海洋",
+      "enum": 0,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:plains",
+      "name": "plains",
+      "cn": "平原",
+      "enum": 1,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:desert",
+      "name": "desert",
+      "cn": "沙漠",
+      "enum": 2,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:extreme_hills",
+      "name": "extreme_hills",
+      "cn": "山地",
+      "enum": 3,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:forest",
+      "name": "forest",
+      "cn": "森林",
+      "enum": 4,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:taiga",
+      "name": "taiga",
+      "cn": "针叶林",
+      "enum": 5,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:swampland",
+      "name": "swampland",
+      "cn": "沼泽",
+      "enum": 6,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:river",
+      "name": "river",
+      "cn": "河流",
+      "enum": 7,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:hell",
+      "name": "hell",
+      "cn": "下界荒地",
+      "enum": 8,
+      "source": "vanilla",
+      "dimension": 1
+    },
+    {
+      "id": "minecraft:the_end",
+      "name": "the_end",
+      "cn": "末地",
+      "enum": 9,
+      "source": "vanilla",
+      "dimension": 2
+    },
+    {
+      "id": "minecraft:legacy_frozen_ocean",
+      "name": "legacy_frozen_ocean",
+      "cn": "冻洋",
+      "enum": 10,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:frozen_river",
+      "name": "frozen_river",
+      "cn": "冻河",
+      "enum": 11,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:ice_plains",
+      "name": "ice_plains",
+      "cn": "积雪的冻原",
+      "enum": 12,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:ice_mountains",
+      "name": "ice_mountains",
+      "cn": "雪山",
+      "enum": 13,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:mushroom_island",
+      "name": "mushroom_island",
+      "cn": "蘑菇岛",
+      "enum": 14,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:mushroom_island_shore",
+      "name": "mushroom_island_shore",
+      "cn": "蘑菇岛岸",
+      "enum": 15,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:beach",
+      "name": "beach",
+      "cn": "沙滩",
+      "enum": 16,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:desert_hills",
+      "name": "desert_hills",
+      "cn": "沙漠丘陵",
+      "enum": 17,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:forest_hills",
+      "name": "forest_hills",
+      "cn": "繁茂的丘陵",
+      "enum": 18,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:taiga_hills",
+      "name": "taiga_hills",
+      "cn": "针叶林丘陵",
+      "enum": 19,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:extreme_hills_edge",
+      "name": "extreme_hills_edge",
+      "cn": "山地边缘",
+      "enum": 20,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:jungle",
+      "name": "jungle",
+      "cn": "丛林",
+      "enum": 21,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:jungle_hills",
+      "name": "jungle_hills",
+      "cn": "丛林丘陵",
+      "enum": 22,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:jungle_edge",
+      "name": "jungle_edge",
+      "cn": "丛林边缘",
+      "enum": 23,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:deep_ocean",
+      "name": "deep_ocean",
+      "cn": "深海",
+      "enum": 24,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:stone_beach",
+      "name": "stone_beach",
+      "cn": "石岸",
+      "enum": 25,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:cold_beach",
+      "name": "cold_beach",
+      "cn": "积雪的沙滩",
+      "enum": 26,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:birch_forest",
+      "name": "birch_forest",
+      "cn": "桦木森林",
+      "enum": 27,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:birch_forest_hills",
+      "name": "birch_forest_hills",
+      "cn": "桦木森林丘陵",
+      "enum": 28,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:roofed_forest",
+      "name": "roofed_forest",
+      "cn": "黑森林",
+      "enum": 29,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:cold_taiga",
+      "name": "cold_taiga",
+      "cn": "积雪的针叶林",
+      "enum": 30,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:cold_taiga_hills",
+      "name": "cold_taiga_hills",
+      "cn": "积雪的针叶林丘陵",
+      "enum": 31,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:mega_taiga",
+      "name": "mega_taiga",
+      "cn": "巨型针叶林",
+      "enum": 32,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:mega_taiga_hills",
+      "name": "mega_taiga_hills",
+      "cn": "巨型针叶林丘陵",
+      "enum": 33,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:extreme_hills_plus_trees",
+      "name": "extreme_hills_plus_trees",
+      "cn": "繁茂的山地",
+      "enum": 34,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:savanna",
+      "name": "savanna",
+      "cn": "热带草原",
+      "enum": 35,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:savanna_plateau",
+      "name": "savanna_plateau",
+      "cn": "热带高原",
+      "enum": 36,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:mesa",
+      "name": "mesa",
+      "cn": "恶地",
+      "enum": 37,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:mesa_plateau_stone",
+      "name": "mesa_plateau_stone",
+      "cn": "繁茂的恶地高原",
+      "enum": 38,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:mesa_plateau",
+      "name": "mesa_plateau",
+      "cn": "恶地高原",
+      "enum": 39,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:warm_ocean",
+      "name": "warm_ocean",
+      "cn": "暖水海洋",
+      "enum": 40,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:deep_warm_ocean",
+      "name": "deep_warm_ocean",
+      "cn": "暖水深海",
+      "enum": 41,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:lukewarm_ocean",
+      "name": "lukewarm_ocean",
+      "cn": "温水海洋",
+      "enum": 42,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:deep_lukewarm_ocean",
+      "name": "deep_lukewarm_ocean",
+      "cn": "温水深海",
+      "enum": 43,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:cold_ocean",
+      "name": "cold_ocean",
+      "cn": "冷水海洋",
+      "enum": 44,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:deep_cold_ocean",
+      "name": "deep_cold_ocean",
+      "cn": "冷水深海",
+      "enum": 45,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:frozen_ocean",
+      "name": "frozen_ocean",
+      "cn": "冻洋",
+      "enum": 46,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:deep_frozen_ocean",
+      "name": "deep_frozen_ocean",
+      "cn": "封冻深海",
+      "enum": 47,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:bamboo_jungle",
+      "name": "bamboo_jungle",
+      "cn": "竹林",
+      "enum": 48,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:bamboo_jungle_hills",
+      "name": "bamboo_jungle_hills",
+      "cn": "竹林丘陵",
+      "enum": 49,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:sunflower_plains",
+      "name": "sunflower_plains",
+      "cn": "向日葵平原",
+      "enum": 129,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:desert_mutated",
+      "name": "desert_mutated",
+      "cn": "沙漠湖泊",
+      "enum": 130,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:extreme_hills_mutated",
+      "name": "extreme_hills_mutated",
+      "cn": "沙砾山地",
+      "enum": 131,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:flower_forest",
+      "name": "flower_forest",
+      "cn": "繁花森林",
+      "enum": 132,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:taiga_mutated",
+      "name": "taiga_mutated",
+      "cn": "针叶林山地",
+      "enum": 133,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:swampland_mutated",
+      "name": "swampland_mutated",
+      "cn": "沼泽山丘",
+      "enum": 134,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:ice_plains_spikes",
+      "name": "ice_plains_spikes",
+      "cn": "冰刺平原",
+      "enum": 140,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:jungle_mutated",
+      "name": "jungle_mutated",
+      "cn": "丛林变种",
+      "enum": 149,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:jungle_edge_mutated",
+      "name": "jungle_edge_mutated",
+      "cn": "丛林边缘变种",
+      "enum": 151,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:birch_forest_mutated",
+      "name": "birch_forest_mutated",
+      "cn": "高大桦木森林",
+      "enum": 155,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:birch_forest_hills_mutated",
+      "name": "birch_forest_hills_mutated",
+      "cn": "高大桦木丘陵",
+      "enum": 156,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:roofed_forest_mutated",
+      "name": "roofed_forest_mutated",
+      "cn": "黑森林丘陵",
+      "enum": 157,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:cold_taiga_mutated",
+      "name": "cold_taiga_mutated",
+      "cn": "积雪的针叶林山地",
+      "enum": 158,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:redwood_taiga_mutated",
+      "name": "redwood_taiga_mutated",
+      "cn": "巨型云杉针叶林",
+      "enum": 160,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:redwood_taiga_hills_mutated",
+      "name": "redwood_taiga_hills_mutated",
+      "cn": "巨型云杉针叶林丘陵",
+      "enum": 161,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:extreme_hills_plus_trees_mutated",
+      "name": "extreme_hills_plus_trees_mutated",
+      "cn": "沙砾山地+",
+      "enum": 162,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:savanna_mutated",
+      "name": "savanna_mutated",
+      "cn": "破碎的热带草原",
+      "enum": 163,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:savanna_plateau_mutated",
+      "name": "savanna_plateau_mutated",
+      "cn": "破碎的热带高原",
+      "enum": 164,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:mesa_bryce",
+      "name": "mesa_bryce",
+      "cn": "被风蚀的恶地",
+      "enum": 165,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:mesa_plateau_stone_mutated",
+      "name": "mesa_plateau_stone_mutated",
+      "cn": "繁茂的恶地高原变种",
+      "enum": 166,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:mesa_plateau_mutated",
+      "name": "mesa_plateau_mutated",
+      "cn": "恶地高原变种",
+      "enum": 167,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:soulsand_valley",
+      "name": "soulsand_valley",
+      "cn": "灵魂沙峡谷",
+      "enum": 178,
+      "source": "vanilla",
+      "dimension": 1
+    },
+    {
+      "id": "minecraft:crimson_forest",
+      "name": "crimson_forest",
+      "cn": "绯红森林",
+      "enum": 179,
+      "source": "vanilla",
+      "dimension": 1
+    },
+    {
+      "id": "minecraft:warped_forest",
+      "name": "warped_forest",
+      "cn": "诡异森林",
+      "enum": 180,
+      "source": "vanilla",
+      "dimension": 1
+    },
+    {
+      "id": "minecraft:basalt_deltas",
+      "name": "basalt_deltas",
+      "cn": "玄武岩三角洲",
+      "enum": 181,
+      "source": "vanilla",
+      "dimension": 1
+    },
+    {
+      "id": "minecraft:jagged_peaks",
+      "name": "jagged_peaks",
+      "cn": "尖峭山峰",
+      "enum": 182,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:frozen_peaks",
+      "name": "frozen_peaks",
+      "cn": "冰封山峰",
+      "enum": 183,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:snowy_slopes",
+      "name": "snowy_slopes",
+      "cn": "积雪的山坡",
+      "enum": 184,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:grove",
+      "name": "grove",
+      "cn": "雪林",
+      "enum": 185,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:meadow",
+      "name": "meadow",
+      "cn": "草甸",
+      "enum": 186,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:lush_caves",
+      "name": "lush_caves",
+      "cn": "繁茂洞穴",
+      "enum": 187,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:dripstone_caves",
+      "name": "dripstone_caves",
+      "cn": "溶洞",
+      "enum": 188,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:stony_peaks",
+      "name": "stony_peaks",
+      "cn": "裸岩山峰",
+      "enum": 189,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:deep_dark",
+      "name": "deep_dark",
+      "cn": "深暗之域",
+      "enum": 190,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:mangrove_swamp",
+      "name": "mangrove_swamp",
+      "cn": "红树林沼泽",
+      "enum": 191,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:cherry_grove",
+      "name": "cherry_grove",
+      "cn": "樱花树林",
+      "enum": 192,
+      "source": "vanilla",
+      "dimension": 0
+    },
+    {
+      "id": "minecraft:pale_garden",
+      "name": "pale_garden",
+      "cn": "苍白花园",
+      "enum": 193,
+      "source": "vanilla",
+      "dimension": 0
+    }
+  ]
+}

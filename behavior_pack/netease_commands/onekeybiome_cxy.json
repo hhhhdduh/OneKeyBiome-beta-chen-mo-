@@ -1,0 +1,25 @@
+{
+    "format_version": "0.0.1",
+    "name": "cxy",
+    "description": "在指定矩形范围内生成指定群系（支持中文名或 minecraft:xxx）",
+    "permission_level": "any",
+    "args": [
+        {
+            "name": "群系",
+            "type": "str"
+        },
+        {
+            "name": "起点",
+            "type": "pos"
+        },
+        {
+            "name": "终点",
+            "type": "pos"
+        },
+        {
+            "name": "改群系类型",
+            "type": "bool",
+            "default": false
+        }
+    ]
+}

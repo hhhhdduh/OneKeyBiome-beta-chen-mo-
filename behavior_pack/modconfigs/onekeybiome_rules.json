@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "default": {
+    "mode": "surface",
+    "depth": 3,
+    "max_depth": 3,
+    "stratum_blocks": [
+      "minecraft:grass_block",
+      "minecraft:dirt",
+      "minecraft:pale_moss_block"
+    ],
+    "stop_blocks": [
+      "minecraft:stone",
+      "minecraft:deepslate",
+      "minecraft:bedrock",
+      "minecraft:air"
+    ],
+    "stop_on_air": true,
+    "note": "默认：表层 3 格"
+  },
+  "profiles": {
+    "pale_garden": {
+      "mode": "surface",
+      "depth": 3,
+      "max_depth": 3,
+      "stratum_blocks": [
+        "minecraft:grass_block",
+        "minecraft:dirt",
+        "minecraft:pale_moss_block",
+        "minecraft:coarse_dirt"
+      ],
+      "stop_blocks": [
+        "minecraft:stone",
+        "minecraft:deepslate",
+        "minecraft:bedrock",
+        "minecraft:air"
+      ],
+      "stop_on_air": true,
+      "note": "表层群系：草/苍白苔藓 3 格即止"
+    },
+    "desert": {
+      "mode": "stratum",
+      "depth": 8,
+      "max_depth": 14,
+      "stratum_blocks": [
+        "minecraft:sand",
+        "minecraft:sandstone",
+        "minecraft:smooth_sandstone",
+        "minecraft:cut_sandstone",
+        "minecraft:red_sand"
+      ],
+      "stop_blocks": [
+        "minecraft:stone",
+        "minecraft:deepslate",
+        "minecraft:granite",
+        "minecraft:diorite",
+        "minecraft:andesite",
+        "minecraft:bedrock",
+        "minecraft:air"
+      ],
+      "stop_on_air": true,
+      "note": "沙约 4 格 + 其下砂岩；遇石头或洞穴空气即停"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "note": "兼容其他模组群系：把别的模组注册的群系写进这里，就会出现在选择器里。也可留空，运行时会自动采样世界里出现过的群系补进列表。 dimension=-1 表示通用（三个维度都能看到），也可填 0/1/2 限定维度。",
+  "biomes": [
+    {
+      "id": "examplemod:custom_forest",
+      "name": "custom_forest",
+      "cn": "示例·自定义森林",
+      "source": "mod",
+      "note": "把 examplemod 换成真实模组命名空间",
+      "dimension": -1
+    },
+    {
+      "id": "examplemod:crystal_plains",
+      "name": "crystal_plains",
+      "cn": "示例·水晶平原",
+      "source": "mod",
+      "dimension": -1
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "OneKeyBiome V16 行为包",
+    "description": "JSON UI：规则过滤、自动深度、留空全图、一键撤回",
+    "uuid": "71717171-7171-4717-8717-717171717171",
+    "version": [0, 6, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "72727272-7272-4727-8727-727272727272",
+      "version": [0, 6, 0]
+    }
+  ]
+}

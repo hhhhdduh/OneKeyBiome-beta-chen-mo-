@@ -1,0 +1,25 @@
+onekeybiome_v16.title=群系选择器
+onekeybiome_v16.hud=打开界面
+onekeybiome_v16.undo=撤回 1 次
+onekeybiome_v16.redo=恢复刚才撤掉的
+onekeybiome_v16.drag=拖动
+onekeybiome_v16.dim_overworld=主世界
+onekeybiome_v16.dim_nether=下界
+onekeybiome_v16.dim_end=末地
+onekeybiome_v16.dim_goto=前往该维度
+onekeybiome_v16.dim_hint=优先展示 %s ｜ 玩家当前在 %s
+onekeybiome_v16.dim_switch_done=已前往 %s
+onekeybiome_v16.dim_locate_hint=定位按玩家当前所在维度执行
+onekeybiome_v16.browser=群系选择器 · 点看详情 / 长按菜单
+onekeybiome_v16.search=搜索（中文名或 ID）
+onekeybiome_v16.pinned=置顶到最前
+onekeybiome_v16.long_generate=生成
+onekeybiome_v16.coord_start=起点
+onekeybiome_v16.coord_end=终点
+onekeybiome_v16.coord_preset=起点 = 玩家当前位置
+onekeybiome_v16.coord_switch=将指定的区域改变为指定群系类型
+onekeybiome_v16.flat_hint=超平坦地图不生成自然群系
+onekeybiome_v16.confirm=请在 3 秒内再点一次确认
+onekeybiome_v16.close=关闭
+onekeybiome_v16.hide=收起界面
+onekeybiome_v16.restore=展开界面

@@ -1,0 +1,8 @@
+{
+  "ui_defs": [
+    "ui/onekeybiome_v16_hud.json",
+    "ui/onekeybiome_v16_browser.json",
+    "ui/onekeybiome_v16_longpress.json",
+    "ui/onekeybiome_v16_coord.json"
+  ]
+}
